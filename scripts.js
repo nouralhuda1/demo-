@@ -18,47 +18,8 @@ let mockRequests = [
 // ============================================
 
 /**
- * Handles form submission with concise validation.
+ * Handles form submission with concise validation DELETING ALL STUDENT STUFF.
  */
-function handleRegistration(event) {
-    event.preventDefault();
-
-    const form = document.getElementById('registrationForm');
-    const emailInput = document.getElementById('inputEmail');
-    const passInput = document.getElementById('inputPassword');
-    const confirmInput = document.getElementById('inputConfirmPassword');
-    const messageDiv = document.getElementById('register-message');
-
-    // Reset previous state
-    form.classList.remove('was-validated');
-    messageDiv.innerHTML = '';
-    
-    // Check 1: Passwords Match (Teacher Requirement)
-    if (passInput.value !== confirmInput.value) {
-        confirmInput.classList.add('is-invalid');
-        messageDiv.innerHTML = '<div class="alert alert-danger" role="alert">Error: Passwords do not match!</div>';
-        return; // Stop execution
-    } else {
-        confirmInput.classList.remove('is-invalid');
-    }
-
-    // Check 2: Simple Email Format (Teacher Requirement)
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(emailInput.value)) {
-        emailInput.classList.add('is-invalid');
-        form.classList.add('was-validated');
-        messageDiv.innerHTML = '<div class="alert alert-danger" role="alert">Please enter a valid email address.</div>';
-        return;
-    } else {
-        emailInput.classList.remove('is-invalid');
-    }
-
-    // If validation passed:
-    messageDiv.innerHTML = '<div class="alert alert-success" role="alert">Registration successful! Redirecting...</div>';
-    setTimeout(() => {
-        window.location.href = '05_login.html';
-    }, 1500);
-}
 
 
 // ============================================
