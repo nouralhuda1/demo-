@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - University Event Portal</title>
+    <!-- Links to external files (Crucial for Student 1 & 3's work) -->
+    <!-- STUDENT 3 TASK: styles.css provides all the visuals and themes -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<!-- STUDENT 3 TASK: The 'student-layout' class applies the bright theme for the login page -->
+<body class="student-layout d-flex flex-column min-vh-100">
+
+    <!-- STUDENT 2 TASK: Full Header -->
+    <header id="main-header" class="shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light container-fluid">
+            <a class="navbar-brand text-indigo-800 fw-bold d-flex align-items-center" href="01_guest_home.html">
+                <i class="fas fa-calendar-alt me-2"></i> Event Portal
+            </a>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link-top" href="01_guest_home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-top" href="02_student_register.html">Register</a>
+                    </li>
+                    <!-- Active link for the current page -->
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-indigo active" href="05_login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- STUDENT 2 TASK: Main Content Area (Login Form) -->
+    <main id="content" class="flex-grow-1 d-flex align-items-center justify-content-center p-4">
+        <div class="card shadow-lg" style="max-width: 450px; width: 100%;">
+            <div class="card-body p-md-5 p-4">
+                <h1 class="card-title text-center text-indigo-700 fw-bold mb-4">Portal Login</h1>
+                <p class="text-center lead mb-5">Sign in to manage your events or access the admin panel.</p>
+
+                <!-- Login Form -->
+                <form>
+                    <div class="mb-4">
+                        <label for="loginEmail" class="form-label fw-semibold">Email Address</label>
+                        <input type="email" class="form-control" id="loginEmail" placeholder="user@uni.edu" required>
+                    </div>
+                    <div class="mb-5">
+                        <label for="loginPassword" class="form-label fw-semibold">Password</label>
+                        <input type="password" class="form-control" id="loginPassword" placeholder="******" required>
+                    </div>
+
+                    <!-- Submission/Role Selection Buttons -->
+                    <div class="d-grid gap-3">
+                        <!-- Student Login Button: Redirects to the student dashboard/home page -->
+                        <a href="01_guest_home.html" class="btn btn-indigo btn-lg shadow-sm">
+                            <i class="fas fa-user me-2"></i> Login as Student
+                        </a>
+                        <!-- Admin Login Button: Redirects to the admin dashboard (Dark Theme) -->
+                        <a href="04_admin_dashboard.html" class="btn btn-warning btn-lg shadow-sm">
+                            <i class="fas fa-user-shield me-2"></i> Login as Admin
+                        </a>
+                    </div>
+                    
+                </form>
+
+                <p class="text-center mt-4">
+                    Don't have an account? <a href="02_student_register.html" class="text-indigo-700 fw-semibold">Create one here</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- STUDENT 2 TASK: Footer -->
+    <footer class="bg-dark text-white p-3 text-center mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 University Event Portal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS for Navbar toggle (and other components) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- STUDENT 1 TASK: scripts.js is included here (can handle simple login logic if needed) -->
+    <script src="scripts.js"></script>
+</body>
+</html>

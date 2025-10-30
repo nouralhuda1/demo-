@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - University Event Portal</title>
+    <!-- Links to external files (Crucial for Student 1 & 3's work) -->
+    <!-- STUDENT 3 TASK: styles.css provides all the visuals and themes -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<!-- STUDENT 3 TASK: The 'student-layout' class applies the bright theme -->
+<body class="student-layout d-flex flex-column min-vh-100">
+
+    <!-- STUDENT 2 TASK: Full Header & Navigation Bar -->
+    <header id="main-header" class="shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light container-fluid">
+            <a class="navbar-brand text-indigo-800 fw-bold d-flex align-items-center" href="01_guest_home.html">
+                <i class="fas fa-calendar-alt me-2"></i> Event Portal
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <!-- Active link for the current page -->
+                    <li class="nav-item">
+                        <a class="nav-link-top active" href="01_guest_home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-top" href="03_student_events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-top" href="02_student_register.html">Register</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-indigo" href="05_login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- STUDENT 2 TASK: Main Content Area and Sidebar -->
+    <div id="site-wrapper-grid" class="flex-grow-1">
+        <!-- STUDENT 2 TASK: Sidebar (Student/User) -->
+        <aside id="sidebar-menu" class="p-3 shadow-lg">
+            <h5 class="text-indigo-700 mb-4 fw-bold">User Access</h5>
+            <nav class="nav flex-column">
+                <a class="nav-link-sidebar active" href="01_guest_home.html"><i class="fas fa-home me-2"></i> Home Dashboard</a>
+                <a class="nav-link-sidebar" href="03_student_events.html"><i class="fas fa-calendar-check me-2"></i> Events List</a>
+                <a class="nav-link-sidebar" href="02_student_register.html"><i class="fas fa-user-plus me-2"></i> Account Registration</a>
+                <a class="nav-link-sidebar mt-4 text-danger" href="05_login.html"><i class="fas fa-sign-out-alt me-2"></i> Logout</a>
+            </nav>
+        </aside>
+
+        <!-- STUDENT 2 TASK: Main Content Area (Guest Home Page Content) -->
+        <main id="main-content" class="p-4 p-md-5">
+            <h1 class="mb-4 text-indigo-800 fw-bolder">Welcome to the University Event Portal</h1>
+
+            <!-- TEACHER REQUIREMENT: Details about the university and intro -->
+            <section id="uni-intro" class="mb-5 p-4 bg-light rounded-3 shadow-sm">
+                <h2 class="h3 text-indigo-700 mb-3">Discover Excellence, Connect with Community</h2>
+                <p class="lead">Our university is dedicated to fostering a vibrant, engaging, and supportive environment. This portal is your gateway to campus life, offering seamless access to registration for academic seminars, student-run clubs, facility bookings, and official university events.</p>
+                <p class="text-muted mb-0">Whether you're looking to host an event, attend a workshop, or review important campus notices, you'll find everything you need here.</p>
+            </section>
+
+            <!-- TEACHER REQUIREMENT: Interactive picture grid where pictures are laid over each other -->
+            <section id="interactive-grid" class="mb-5">
+                <h2 class="h3 text-indigo-700 mb-4 border-bottom pb-2">Campus Highlights</h2>
+                <!-- STUDENT 3 TASK: The CSS (styles.css) will handle the specific positioning and hover effects to make these images overlap and be 'interactive' -->
+                <div class="overlapping-gallery">
+                    <img src="https://placehold.co/300x200/4F46E5/FFFFFF?text=Library" alt="University Library" class="gallery-image img-1 shadow-lg rounded-3">
+                    <img src="https://placehold.co/300x200/6366F1/FFFFFF?text=Lecture+Hall" alt="Lecture Hall" class="gallery-image img-2 shadow-lg rounded-3">
+                    <img src="https://placehold.co/300x200/818CF8/FFFFFF?text=Student+Union" alt="Student Union Building" class="gallery-image img-3 shadow-lg rounded-3">
+                    <img src="https://placehold.co/300x200/A5B4FC/FFFFFF?text=Sports+Field" alt="Sports Field" class="gallery-image img-4 shadow-lg rounded-3">
+                </div>
+                <p class="text-center text-muted small mt-4">Hover over or tap the images above to explore our campus!</p>
+            </section>
+
+        </main>
+    </div>
+    
+    <!-- STUDENT 2 TASK: Footer -->
+    <footer class="bg-dark text-white p-3 text-center mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 University Event Portal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS for Navbar toggle (and other components) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- STUDENT 1 TASK: scripts.js is included here (for any future interactions) -->
+    <script src="scripts.js"></script>
+</body>
+</html>
